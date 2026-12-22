@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — LuesiaTrails</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8f6;
+      --card: #ffffff;
+      --text: #1b2820;
+      --muted: #4b6154;
+      --accent: #1b4332;
+      --border: #d8e2dc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1713;
+        --card: #16221b;
+        --text: #e6efe9;
+        --muted: #9eb3a6;
+        --accent: #4ade80;
+        --border: #25382d;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    h1 { color: var(--accent); margin-bottom: 6px; font-size: 1.8rem; }
+    h2 { color: var(--accent); margin-top: 0; font-size: 1.15rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidad — LuesiaTrails</h1>
+    <p class="meta">Última actualización: diciembre de 2026</p>
+
+    <section>
+      <h2>1. Uso sin cuenta y cuenta opcional de Google</h2>
+      <p>Puedes consultar mapas, rutas oficiales, meteorología (Orache), Horizonte 3D, flora y fauna y avisos públicos sin iniciar sesión.</p>
+      <p>Iniciar sesión con <strong>Google</strong> es necesario únicamente si deseas:</p>
+      <ul>
+        <li>Comunicar o confirmar incidencias públicas y batidas de caza (tu nombre y correo <strong>nunca</strong> se muestran públicamente).</li>
+        <li>Guardar y sincronizar en la nube tus datos privados: hasta 50 rutas privadas, hasta 50 puntos privados y tu lista de flora/fauna avistada.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Qué datos se guardan en la nube y cuáles solo en tu móvil</h2>
+      <ul>
+        <li><strong>Privados en Firebase Firestore (solo accesibles por tu cuenta):</strong> rutas privadas compactadas (coordenadas GPS, desnivel, distancia, fecha), puntos personales y especies marcadas como vistas.</li>
+        <li><strong>Públicos (anónimos):</strong> incidencias en caminos (tipo, gravedad, descripción, ubicación) y batidas de caza. Se muestran siempre como «Comunidad LuesiaTrails», sin correo ni nombre real.</li>
+        <li><strong>Solo en tu dispositivo:</strong> las fotografías personales que tomes de flora y fauna, tus mapas descargados, relieve 3D y audios de aves permanecen exclusivamente en la memoria de tu teléfono.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Ubicación (GPS) y cámara</h2>
+      <p>El permiso de ubicación se utiliza para situarte en el mapa, grabar recorridos (incluyendo seguimiento en segundo plano con notificación persistente activa) y comprobar que las incidencias comunicadas pertenecen al entorno de Luesia (&lt; 40 km de Fuente L'Artica). La cámara se utiliza únicamente en modo AR y para fotos personales de especies guardadas en local.</p>
+    </section>
+
+    <section>
+      <h2>4. Fuentes externas de datos abiertos</h2>
+      <p>La aplicación consulta datos abiertos de IGN España / PNOA, OpenStreetMap, OpenTopoMap, Waymarked Trails, AEMET, Meteoalarm, Open-Meteo, RainViewer, Wikimedia Commons, Xeno-canto y AWS Terrain Tiles.</p>
+    </section>
+
+    <section>
+      <h2>5. Eliminación de cuenta y datos</h2>
+      <p>Puedes eliminar tu cuenta y todos tus datos privados almacenados en la nube en cualquier momento desde la propia aplicación: <strong>Usuario → Eliminar mi cuenta y datos de la nube</strong>. Al confirmar, se borran tus rutas privadas, puntos personales, avistamientos y tu cuenta de Firebase Authentication de forma inmediata.</p>
+    </section>
+
+    <section>
+      <h2>6. Contacto</h2>
+      <p>Para cualquier consulta relacionada con la privacidad o el tratamiento de datos en LuesiaTrails, puedes escribir al correo de soporte: <a href="mailto:fardacholab@gmail.com">fardacholab@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
