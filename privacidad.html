@@ -53,45 +53,53 @@
 <body>
   <main>
     <h1>Política de Privacidad — LuesiaTrails</h1>
-    <p class="meta">Última actualización: diciembre de 2026</p>
+    <p class="meta">Última actualización: 24 de diciembre de 2026</p>
 
     <section>
-      <h2>1. Uso sin cuenta y cuenta opcional de Google</h2>
-      <p>Puedes consultar mapas, rutas oficiales, meteorología (Orache), Horizonte 3D, flora y fauna y avisos públicos sin iniciar sesión.</p>
+      <h2>1. Uso sin cuenta y sin sesión anónima automática</h2>
+      <p>Puedes consultar mapas, rutas oficiales, meteorología (Orache), Horizonte 3D, flora y fauna y avisos públicos <strong>sin iniciar sesión</strong>. La aplicación <strong>no crea cuentas anónimas automáticas</strong> al arrancar.</p>
       <p>Iniciar sesión con <strong>Google</strong> es necesario únicamente si deseas:</p>
       <ul>
-        <li>Comunicar o confirmar incidencias públicas y batidas de caza (tu nombre y correo <strong>nunca</strong> se muestran públicamente).</li>
-        <li>Guardar y sincronizar en la nube tus datos privados: hasta 50 rutas privadas, hasta 50 puntos privados y tu lista de flora/fauna avistada.</li>
+        <li>Comunicar o confirmar incidencias públicas y batidas de caza (máximo 2 batidas al día; tu nombre y correo <strong>nunca</strong> se muestran públicamente).</li>
+        <li>Reportar contenido inapropiado.</li>
+        <li>Guardar y sincronizar en la nube tus datos privados: hasta 50 rutas privadas, hasta 50 puntos privados, tu lista de flora/fauna avistada y tus preferencias de moderación (autores bloqueados y aceptación de normas).</li>
       </ul>
     </section>
 
     <section>
       <h2>2. Qué datos se guardan en la nube y cuáles solo en tu móvil</h2>
       <ul>
-        <li><strong>Privados en Firebase Firestore (solo accesibles por tu cuenta):</strong> rutas privadas compactadas (coordenadas GPS, desnivel, distancia, fecha), puntos personales y especies marcadas como vistas.</li>
-        <li><strong>Públicos (anónimos):</strong> incidencias en caminos (tipo, gravedad, descripción, ubicación) y batidas de caza. Se muestran siempre como «Comunidad LuesiaTrails», sin correo ni nombre real.</li>
-        <li><strong>Solo en tu dispositivo:</strong> las fotografías personales que tomes de flora y fauna, tus mapas descargados, relieve 3D y audios de aves permanecen exclusivamente en la memoria de tu teléfono.</li>
+        <li><strong>Privados en Firebase Firestore (solo accesibles por tu cuenta):</strong> rutas privadas compactadas (coordenadas GPS, desnivel, distancia, fecha), puntos personales, especies marcadas como vistas y preferencias de moderación.</li>
+        <li><strong>Públicos (anónimos):</strong> incidencias en caminos (tipo, gravedad, descripción, ubicación) y batidas de caza (sin fotos ni enlaces web). Se muestran siempre como «Comunidad LuesiaTrails», sin correo ni nombre real. El correo de Google asociado al aviso se registra únicamente en una colección privada de auditoría (<code>/admin_audit</code>) accesible de forma exclusiva por el administrador para moderación anti-abuso, nunca visible para otros usuarios.</li>
+        <li><strong>Moderación de contenido generado por usuarios:</strong> antes de publicar se exige aceptar unas normas breves de uso; se bloquean enlaces/URLs en texto en cliente y servidor; cualquier usuario puede reportar publicaciones (<code>/moderation_reports</code>) o bloquear localmente a un autor (reversible en Ajustes). El administrador puede eliminar contenido y suspender cuentas infractoras (<code>/banned_users</code>).</li>
+        <li><strong>Solo en tu dispositivo:</strong> las fotografías personales que tomes de flora y fauna, tus mapas descargados, relieve 3D/LiDAR y audios de aves permanecen exclusivamente en la memoria interna privada de tu teléfono.</li>
+        <li><strong>Sin trackers ni publicidad:</strong> la app no integra analítica de terceros, publicidad ni SDKs de rastreo.</li>
       </ul>
     </section>
 
     <section>
-      <h2>3. Ubicación (GPS) y cámara</h2>
-      <p>El permiso de ubicación se utiliza para situarte en el mapa, grabar recorridos (incluyendo seguimiento en segundo plano con notificación persistente activa) y comprobar que las incidencias comunicadas pertenecen al entorno de Luesia (&lt; 40 km de Fuente L'Artica). La cámara se utiliza únicamente en modo AR y para fotos personales de especies guardadas en local.</p>
+      <h2>3. Ubicación (GPS), cámara y notificaciones</h2>
+      <ul>
+        <li><strong>Ubicación (GPS):</strong> se utiliza únicamente para situarte en el mapa, grabar o seguir recorridos (incluido seguimiento en segundo plano con notificación persistente activa), usar Horizonte 3D / SOS y comprobar que las incidencias o batidas pertenecen al entorno de Luesia (&lt; 40 km de Fuente L'Artica).</li>
+        <li><strong>Meteorología sin enviar tu GPS:</strong> las consultas meteorológicas a <strong>Open-Meteo</strong> se realizan con <strong>coordenadas fijas del municipio de Luesia</strong>, nunca con la ubicación GPS del usuario.</li>
+        <li><strong>Comprobaciones periódicas en segundo plano (Android):</strong> un servicio programado consulta aproximadamente cada <strong>30 minutos</strong> los avisos meteorológicos de <strong>MeteoAlarm</strong> para Luesia / Cinco Villas. Los avisos automáticos de nuevas <strong>batidas de caza</strong> están <strong>desactivados por defecto</strong> y solo se consultan y notifican si el usuario activa voluntariamente la opción en Ajustes.</li>
+        <li><strong>Cámara:</strong> se solicita únicamente cuando el usuario activa la cámara AR en Horizonte 3D o realiza una foto personal de flora/fauna (guardada solo en local).</li>
+      </ul>
     </section>
 
     <section>
       <h2>4. Fuentes externas de datos abiertos</h2>
-      <p>La aplicación consulta datos abiertos de IGN España / PNOA, OpenStreetMap, OpenTopoMap, Waymarked Trails, AEMET, Meteoalarm, Open-Meteo, RainViewer, Wikimedia Commons, Xeno-canto y AWS Terrain Tiles.</p>
+      <p>La aplicación consulta datos abiertos de IGN España / PNOA, OpenStreetMap, OpenTopoMap, Waymarked Trails, AEMET, MeteoAlarm, Open-Meteo, RainViewer, Wikimedia Commons, Xeno-canto y AWS Terrain Tiles.</p>
     </section>
 
     <section>
-      <h2>5. Eliminación de cuenta y datos</h2>
-      <p>Puedes eliminar tu cuenta y todos tus datos privados almacenados en la nube en cualquier momento desde la propia aplicación: <strong>Usuario → Eliminar mi cuenta y datos de la nube</strong>. Al confirmar, se borran tus rutas privadas, puntos personales, avistamientos y tu cuenta de Firebase Authentication de forma inmediata.</p>
+      <h2>5. Eliminación de cuenta y datos (incluido <code>/admin_audit</code>)</h2>
+      <p>Puedes borrar todos tus datos locales (tracks grabados, puntos privados, fauna/flora avistada, fotos personales y preferencias) y eliminar tu cuenta y datos en la nube en cualquier momento desde la app: <strong>Usuario → Borrar mis datos de la app</strong> (solicitando reautenticación reciente con Google cuando proceda). Al eliminar tu cuenta se borran tus datos privados de Firestore, tus incidencias y batidas propias, tus registros asociados en <code>/admin_audit</code> y tu cuenta de Firebase Auth.</p>
     </section>
 
     <section>
       <h2>6. Contacto</h2>
-      <p>Para cualquier consulta relacionada con la privacidad o el tratamiento de datos en LuesiaTrails, puedes escribir al correo de soporte: <a href="mailto:fardacholab@gmail.com">fardacholab@gmail.com</a>.</p>
+      <p>Para cualquier consulta sobre privacidad o tratamiento de datos en LuesiaTrails, escribe a: <a href="mailto:fardacholab@gmail.com">fardacholab@gmail.com</a>.</p>
     </section>
   </main>
 </body>
